@@ -1,0 +1,6 @@
+customer_id,customer_name,segment,region
+C001,Alice Retail,Retail,North
+C002,Beacon Corp,Enterprise,South
+C003,Cedar Stores,SMB,East
+C004,Delta Office,Retail,West
+C005,Evergreen LLC,Enterprise,Central

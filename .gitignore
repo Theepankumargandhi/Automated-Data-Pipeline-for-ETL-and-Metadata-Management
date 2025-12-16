@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+mlruns/
+artifacts/logs/*.log
+artifacts/exports/*.csv
+artifacts/metadata/*.json
+artifacts/reports/*.json
+warehouse.db
